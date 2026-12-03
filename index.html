@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BridgeGuard | Crack Detection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">BG</span><span>BridgeGuard</span></a>
+    <span class="status" id="connectionStatus"><i></i> Checking model connection</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">AI-POWERED INFRASTRUCTURE INSPECTION</div>
+      <h1>Bridge Crack<br><span>Detection System</span></h1>
+      <p class="intro">Upload a bridge surface image and let the trained AI model check it for visible cracks.</p>
+    </section>
+
+    <section class="workspace">
+      <div class="panel upload-panel">
+        <div class="panel-heading">
+          <div><p class="step">STEP 01</p><h2>Upload an image</h2></div>
+          <span class="file-type">JPG · PNG · WEBP</span>
+        </div>
+
+        <label class="dropzone" id="dropzone" for="imageInput">
+          <input id="imageInput" type="file" accept="image/png,image/jpeg,image/webp">
+          <span class="upload-icon">↑</span>
+          <strong>Drag and drop your image here</strong>
+          <span class="muted">or <span class="browse">browse files</span> from your device</span>
+          <span class="muted small">Maximum recommended size: 10 MB</span>
+        </label>
+
+        <div class="preview-wrap hidden" id="previewWrap">
+          <div class="preview-title"><strong>Image preview</strong><button class="text-button" id="removeBtn" type="button">Remove image</button></div>
+          <img id="previewImage" alt="Selected bridge surface preview">
+          <div class="file-meta" id="fileMeta"></div>
+        </div>
+
+        <button class="primary-button" id="analyzeBtn" type="button" disabled>Analyze image <span>→</span></button>
+        <p class="hint" id="hint">Choose an image to enable the next step.</p>
+      </div>
+
+      <aside class="panel result-panel">
+        <p class="step">STEP 02</p>
+        <h2>Analysis result</h2>
+        <div class="result-placeholder" id="resultPlaceholder">
+          <div class="scan-icon">⌕</div>
+          <strong>Waiting for image</strong>
+          <p>Your AI inspection result will appear here after we connect the model.</p>
+        </div>
+        <div class="result-content hidden" id="resultContent">
+          <span class="demo-label">AI ANALYSIS</span>
+          <h3 id="predictionTitle">Ready to analyze</h3>
+          <p id="predictionDetails">Select an image and click Analyze image.</p>
+        </div>
+        <div class="result-footer"><span class="status-dot" id="modelStatusDot"></span> Model connection: <strong id="modelStatusText">Checking...</strong></div>
+      </aside>
+    </section>
+
+    <section class="info-row">
+      <div><span class="info-icon">◎</span><div><strong>Image preview</strong><p>Check the selected surface image before analysis.</p></div></div>
+      <div><span class="info-icon">⌁</span><div><strong>AI integration next</strong><p>We will connect your trained model after the frontend is ready.</p></div></div>
+      <div><span class="info-icon">◈</span><div><strong>Simple workflow</strong><p>Select an image, preview it, then analyze it.</p></div></div>
+    </section>
+
+    <footer>BridgeGuard · Crack detection interface <span>Prototype — not for structural safety decisions</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

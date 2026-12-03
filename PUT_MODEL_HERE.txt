@@ -1,0 +1,1 @@
+Place bridge_crack_model.keras here and class_names.json here. Generate both with the Colab export cell in COLAB_MODEL_COMPRESSION.py.
